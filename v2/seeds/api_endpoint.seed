@@ -1,0 +1,4 @@
+{
+    "description": "A seed for a new API endpoint route in the web server.",
+    "potential_path": "../templates/endpoint_route.py.template"
+}

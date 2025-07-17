@@ -1,0 +1,31 @@
+{
+    "instances": {
+        "instance_76416480": {
+            "seed": "seeds/command_template.seed",
+            "filename": "instance_76416480.tmp",
+            "status": "Harvested",
+            "planted_at": "2025-07-16 23:59:44.402086",
+            "last_tended_at": "2025-07-17 00:01:58.377057",
+            "product_name": "create_seed.py.snippet",
+            "harvested_at": "2025-07-17 00:02:38.178049"
+        },
+        "instance_a68e2991": {
+            "seed": "seeds/graft_command_template.seed",
+            "filename": "instance_a68e2991.tmp",
+            "status": "Harvested",
+            "planted_at": "2025-07-17 00:34:47.241977",
+            "last_tended_at": "2025-07-17 00:35:18.769893",
+            "product_name": "graft.py.snippet",
+            "harvested_at": "2025-07-17 00:35:41.968356"
+        },
+        "instance_b56af503": {
+            "seed": "seeds/api_endpoint_template.seed",
+            "filename": "instance_b56af503.tmp",
+            "status": "Harvested",
+            "planted_at": "2025-07-17 00:41:38.426294",
+            "last_tended_at": "2025-07-17 00:43:46.494360",
+            "product_name": "user_endpoint.py.snippet",
+            "harvested_at": "2025-07-17 00:44:25.056442"
+        }
+    }
+}

@@ -1,0 +1,15 @@
+{
+    "instances": {
+        "instance_5b9eb0fd": {
+            "seed": "seeds/new_plugin.seed",
+            "filename": "instance_5b9eb0fd.tmp",
+            "status": "Planted"
+        },
+        "instance_a6ce177d": {
+            "seed": "seeds/new_plugin.seed",
+            "filename": "instance_a6ce177d.tmp",
+            "status": "Harvested",
+            "product_name": "test_plugin.py"
+        }
+    }
+}

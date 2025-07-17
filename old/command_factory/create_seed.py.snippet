@@ -1,0 +1,25 @@
+# --- Action for: create_seed ---
+
+def create_seed():
+   """Interactively creates a new seed file."""
+    seed_name = input('Enter a name for the new seed (e.g., my_new_idea): ')
+    seed_desc = input('Enter a short description: ')
+    seed_potential = input('Enter the potential (the core content or template): ')
+
+    seed_data = {
+        'description': seed_desc,
+        'potential': seed_potential
+    }
+
+    file_path = os.path.join('seeds', f'{seed_name}.seed')
+    with open(file_path, 'w', encoding='utf-8') as f:
+        json.dump(seed_data, f, indent=4)
+
+    print(f'
+Success! New seed created at {file_path}'),
+
+# --- CLI hook for: create_seed ---
+# Add this elif block to the main 'if __name__ == "__main__":' section
+
+        elif command == "create_seed":,
+            create_seed(),

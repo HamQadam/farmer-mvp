@@ -1,0 +1,5 @@
+{
+      "description": "A seed for a new web server handler.",
+      "placeholders": ["ClassName", "ResponseJSON"],
+      "potential_path": "../templates/handler.py.template"
+}

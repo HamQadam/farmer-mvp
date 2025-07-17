@@ -1,0 +1,4 @@
+{
+    "description": "A template for a new handler class and its route in the web server.",
+    "potential": "# Handler for {endpoint_name}\n\nclass {class_name}(BaseHTTPRequestHandler):\ndef do_GET(self):\nself.send_response(200)\nself.send_header('Content-type', 'application/json')\nself.end_headers()\nself.wfile.write(json.dumps({response_json}).encode('utf-8'))\n\n# Route for {endpoint_name}\n\n\n    elif self.path == '{endpoint_path}':\n        # We need to find a way to call the new handler.\n        # For now, let's just put the logic inline.\n        self._send_response({response_json})"
+}

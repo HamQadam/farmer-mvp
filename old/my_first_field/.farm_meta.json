@@ -1,0 +1,13 @@
+{
+    "instances": {
+        "instance_d6ff1b13": {
+            "seed": "seeds/simple_py_template.seed",
+            "filename": "instance_d6ff1b13.tmp",
+            "status": "Harvested",
+            "planted_at": "2025-07-16 23:32:11.799436",
+            "last_tended_at": "2025-07-16 23:34:21.680942",
+            "product_name": "hello.py",
+            "harvested_at": "2025-07-16 23:35:42.853752"
+        }
+    }
+}

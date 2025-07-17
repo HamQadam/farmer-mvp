@@ -1,0 +1,2 @@
+        elif self.path == '{endpoint_path}':
+            self._send_response({response_json})

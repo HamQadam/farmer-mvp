@@ -1,0 +1,12 @@
+{
+    "instances": {
+        "instance_3a4a1b44": {
+            "seed": "seeds/api_endpoint.seed",
+            "filename": "instance_3a4a1b44.tmp",
+            "status": "Harvested",
+            "planted_at": "2025-07-17 01:45:36.631203",
+            "last_tended_at": "2025-07-17 01:46:32.128015",
+            "product_name": "users_endpoint.py.snippet"
+        }
+    }
+}

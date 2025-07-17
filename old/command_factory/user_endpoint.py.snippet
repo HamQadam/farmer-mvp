@@ -1,0 +1,16 @@
+# Handler for User Endpoint
+
+class UserHandler(BaseHTTPRequestHandler):
+def do_GET(self):
+self.send_response(200)
+self.send_header('Content-type', 'application/json')
+self.end_headers()
+self.wfile.write(json.dumps({'user_id': 1, 'name': 'Dhuha'}).encode('utf-8'))
+
+# Route for User Endpoint
+
+
+    elif self.path == '/user':
+        # We need to find a way to call the new handler.
+        # For now, let's just put the logic inline.
+        self._send_response({'user_id': 1, 'name': 'Dhuha'})

@@ -1,0 +1,4 @@
+{
+    "description": "A simple seed to generate a Python hello world script.",
+    "potential": "def main():\n    print(\"Hello, {name}!\")\n\nif __name__ == '__main__':\n    main()"
+}

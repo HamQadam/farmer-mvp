@@ -1,0 +1,4 @@
+{
+    "description": "A specialized seed for generating a new, empty farmer plugin file.",
+    "potential_path": "../templates/new_plugin.py.template"
+}

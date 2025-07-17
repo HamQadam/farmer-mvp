@@ -1,0 +1,4 @@
+{
+    "description": "A seed to create a new, self-contained farmer plugin.",
+    "potential_path": "../templates/python_plugin.template"
+}

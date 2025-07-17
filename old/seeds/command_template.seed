@@ -1,0 +1,4 @@
+{
+  "description": "A template for creating a new command function and its CLI entry point in farmer.py.",
+  "potential": "# --- Action for: {command_name} ---\n\ndef {command_name}({function_args}):\n   \"\"\"{command_description}\"\"\"\n    {function_logic},\n\n# --- CLI hook for: {command_name} ---\n# Add this elif block to the main 'if __name__ == \"__main__\":' section\n\n        elif command == \"{command_name}\":,\n            {cli_logic},\n"
+}

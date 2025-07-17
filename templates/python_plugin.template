@@ -1,0 +1,8 @@
+COMMAND_METADATA = {
+    'name': '{command_name}',
+    'description': '{command_description}'
+}
+
+def execute(args, farmer_core):
+    """{command_description}"""
+    {function_logic}
